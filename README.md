@@ -1,10 +1,7 @@
 # wp81Curl
 
 A small `curl` replacement for **Windows Phone 8.1 (ARM32)**, as a Win32
-console application. It implements the part of curl's command line that a
-shell script needs to get a Google OAuth token and upload a file to Google
-Cloud Storage. It uses the same option names and exit codes as curl, so it can
-take curl's place in such a script.
+console application. 
 
 ```
 wp81Curl -s https://oauth2.googleapis.com/token -d "grant_type=urn:ietf:params:oauth:grant-type:jwt-bearer&assertion=$JWT"
