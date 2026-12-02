@@ -186,4 +186,4 @@ wp81Curl/
 Copy `wp81Curl.exe` to the phone, for example in `C:\Data\USERS\Public\Documents`,
 and run it from a console session.
 
-- [Install a telnet server on the phone](https://github.com/fredericGette/wp81documentation/tree/main/telnetOverUsb#readme), in order to run the application.
+- [Install an SSH server on the phone](https://github.com/fredericGette/wp81sshd), in order to run the application.
